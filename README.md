@@ -3,14 +3,14 @@
 # Võ Tấn Bản (Ban Vo Tan)
 
 **Kỹ sư Phần mềm & Học viên Cao học Hệ thống Thông tin**  
-*Trường Đại học Thủ Dầu Một (TDMU), Việt Nam*
+*Trường Đại học Thủ Dầu Một (TDMU) · Bình Dương & Tháp Mười, Đồng Tháp, Việt Nam*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-btvdev03.github.io-1e1c1b?style=flat-square&logo=googlechrome&logoColor=white)](https://btvdev03.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-btvdev03-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/btvdev03)
 [![Email](https://img.shields.io/badge/Email-btv.dev03%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:btv.dev03@gmail.com)
 [![Facebook](https://img.shields.io/badge/Facebook-btvdev03-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/btvdev03)
 
-*Kỹ sư Kỹ thuật Phần mềm & Học viên Cao học Hệ thống Thông tin tại Trường Đại học Thủ Dầu Một (TDMU). Xuất thân từ vùng quê sen hồng Tháp Mười (Đồng Tháp), học tập và làm việc tại Bình Dương(Nay là TP, Hồ Chí Minh), đam mê xây dựng những hệ thống phần mềm thực tế, bền bỉ và giải pháp chuyển đổi số hữu ích.*
+*Kỹ sư Kỹ thuật Phần mềm & Học viên Cao học Hệ thống Thông tin tại Trường Đại học Thủ Dầu Một (TDMU). Xuất thân từ vùng quê hương sen hồng Tháp Mười (Đồng Tháp), học tập và làm việc tại Bình Dương, đam mê xây dựng những hệ thống phần mềm thực tế, bền bỉ và giải pháp chuyển đổi số hữu ích.*
 
 </div>
 
@@ -30,7 +30,7 @@
 
 - **Hệ thống Thông tin & Khai phá Tri thức:** Mô hình hóa dữ liệu quan hệ, đồ thị tri thức (Knowledge Graph) và tìm kiếm thông tin ngữ nghĩa (Semantic Information Retrieval).
 - **Kiến trúc Phần mềm Doanh nghiệp Bền bỉ:** Thiết kế hệ thống phân tán, máy trạng thái (Finite State Machine), audit trail bất biến và đồng bộ dữ liệu đa chi nhánh.
-- **Giải pháp Số hóa & Chi phí Thấp:** Xây dựng các công cụ phần mềm phục vụ nông sản, kho vận cảng sông và doanh nghiệp vừa và nhỏ địa phương.
+- **Giải pháp Số hóa Mộc mạc & Chi phí Thấp:** Xây dựng các công cụ phần mềm phục vụ nông sản, kho vận cảng sông và doanh nghiệp vừa và nhỏ địa phương.
 
 ---
 
